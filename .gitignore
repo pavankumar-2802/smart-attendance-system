@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+dist/
+dist-ssr/
+*.local
+node_modules
+*.sqlite
+data/
+model_cache/
+*.zip
+.env
+.env.*
+!.env.example
